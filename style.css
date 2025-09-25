@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.car{
+    background-color: black;
+}
+
+header{
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+}
+img{
+ 
+ 
+width: 1273px;
+height: 554px;
+margin: 0px 50px;
+
+
+
+
+}
+.card{
+    background-color: #272C3D;
+}
+.olma h1{
+    display: flex;
+    justify-content: center;
+}
+
+
+.nok h1{
+    display: flex;
+    justify-content: center;
+    color: white;
+    background-color: black;
+}
+.olma img{
+    width: 300px;
+    height: 300px;
+}
+.anor{
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+}
+
+
+.tok img{
+    width: 400px;
+    height: 234px;
+    
+}
+
+.card_1 { 
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    color: white;
+}
+
+.card_1 p {
+    width: 323px;
+}
+
+
+.tok{
+    display: flex;
+    justify-content: center;
+    background-color: #272C3D;
+    padding: 50px;
+
+}
+.tok h1{
+    color: white;
+}
+.img{
+    background-color: black;
+    padding: 30px;
+    
+}
+.html img{
+    width: 38px;
+    height: 38px;
+}
+.html{
+    background-color: #272C3D;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.it{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
